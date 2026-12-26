@@ -1,0 +1,33 @@
+[tool.poetry]
+name = "static-code-analysis-cfg"
+version = "0.1.0"
+description = "A Python-based tool for constructing Control Flow Graphs (CFG) from source code, analyzing the graphs to detect dead-code and memory leaks, and generating a user-friendly report."
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+]
+authors = [
+    {name = "Qwen", email = "qwen@example.com"}
+]
+dependencies = {
+    "click": ">=8.0.0,<9.0.0"
+}
+
+[tool.poetry.scripts]
+cli = "src.cli:main"
+wui = "src.web_ui:main"
+
+[build-system]
+requires = [
+    "poetry-core>=1.0.0"
+]
+dependencies = [
+    "click",
+    "pytest",
+    "coverage"
+]
